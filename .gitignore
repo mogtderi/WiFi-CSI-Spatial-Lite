@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Private / Full-Edition Core Files (NEVER COMMIT)
+csi_server.py
+firmware/
+*.ino
+*.cpp
+*.h
+*.bin
+
+# Logs & Raw CSI Captures
+*.log
+*.csv
+*.txt
+!requirements.txt
+.DS_Store
+Thumbs.db
